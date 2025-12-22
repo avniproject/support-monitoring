@@ -14,7 +14,6 @@
 - **Leadership Portal**: Partner health, trends analysis, metrics, implementations
 
 **Key Features:**
-- ✅ Free forever ($0/month)
 - ✅ Role-based access control
 - ✅ Auto-sync with Freshdesk
 - ✅ Mobile responsive
